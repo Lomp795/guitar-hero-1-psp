@@ -68,3 +68,8 @@ Progress and settings save to `PSP/SAVEDATA/GH1PORT` on the memory stick.
   you report a problem.
 - This project isn't affiliated with or endorsed by Activision, Harmonix or
   RedOctane.
+
+## Credits
+
+- landon: decompilation, port and hardware testing
+- Claude (Anthropic): co-developed the PSP port
