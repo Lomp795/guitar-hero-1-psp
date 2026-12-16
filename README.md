@@ -36,6 +36,14 @@ mixed at the half rate they were recorded at. The venues' strings of stage
 lights are also drawn more cheaply. In our test laps the frame rate with
 star power on went from about 43 fps to about 47 fps.
 
+### Lighting fixed on all stages
+
+Stage pieces with their own baked-in colours ignored the venue's lighting:
+their colours replaced it instead of being lit by it. They now take the
+venue's light as on the PS2, on every stage, so they brighten and darken
+with the light show. It shows most at the Festival, where the glowing light
+panels were stuck at full white and now flash on and off with the show.
+
 ### Upgrading from Beta 1.0
 
 Replace `EBOOT.PBP` with the new one. Your `gen` folder and your saves
