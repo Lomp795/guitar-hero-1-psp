@@ -7,36 +7,34 @@ copy of the PS2 disc.
 
 ## What's new in Beta 2.0
 
-### The band comes alive
+### Fixed menus
 
-- **The band animates through the song.** The bassist, drummer and singer
-  now switch between their idle, playing, tempo and big-finish animations
-  as the song goes, instead of looping one idle animation the whole time.
-  When you win a song, they finish with their win animations.
-- **The guitarist walks the stage.** In the Big Club, Theatre, Arena and
-  Festival, the guitarist turns, walks to a new spot and stops, as on the
-  PS2, instead of standing in one place. (The Basement and Small Club stages
-  have no spots to walk to.)
+Some menus filled the right side of the screen while the left side stayed
+black. All menus are now centred at 4:3, with even bars on both sides.
 
-### Faster
+### Better frame rate
 
-- **Higher frame rate in songs.** The band members' low-detail models were
-  being drawn on top of their full-detail ones. Now only one is drawn. On a
-  PSP-3000 the average frame rate in a lap of six venues went from about
-  43 fps to about 50 fps, and the slow moments improved by about the same.
-  The extra animation and walking cost no measurable frame rate.
-- **Cheaper stage lights.** The strings of lights in the venues (650 of them
-  in the Basement) are drawn from a compact copy.
-- **Cheaper star power sound.** Star power plays many sound effects at once;
-  they're now mixed at half rate where they were recorded that way.
+The band members' low-detail models were being drawn on top of their
+full-detail ones; now only one is drawn. On a PSP-3000, the average frame
+rate across a lap of all six venues went from about 43 fps to about 50 fps,
+and the slowest moments improved by about as much.
 
-### Fixes
+### Band members now animate
 
-- **Menus are an even 4:3.** Some menus' backgrounds filled the right side
-  of the screen while the left side stayed black. They're now centred with
-  even bars on both sides.
-- **Festival light panels follow the light show.** The glowing panels were
-  always full white. They now light up and go dark with the stage lights.
+The bassist, drummer and singer used to loop one idle animation for the
+whole song. They now switch between idle, playing, tempo and finale
+animations as the song goes, and finish with their win animations when you
+win. The guitarist also walks between spots on stage in the Big Club,
+Theatre, Arena and Festival, as on the PS2. None of this costs a measurable
+frame rate.
+
+### Star power frame rate fixed
+
+Turning on star power used to cost a lot of frame rate. Star power plays
+many sound effects at once, and each was mixed at full rate; they're now
+mixed at the half rate they were recorded at. The venues' strings of stage
+lights are also drawn more cheaply. In our test laps the frame rate with
+star power on went from about 43 fps to about 47 fps.
 
 ### Upgrading from Beta 1.0
 
